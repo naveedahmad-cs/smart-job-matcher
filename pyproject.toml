@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68,<82"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "smart-job-matcher"
+version = "0.1.0"
+description = "A job-matching assistant for fresh graduates, built with Python and machine learning."
+readme = "README.md"
+requires-python = ">=3.12,<3.14"
+license = { text = "MIT" }
+dependencies = [
+    "fastapi==0.115.6",
+    "pydantic==2.10.4",
+    "scikit-learn==1.6.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==8.3.4"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]

@@ -1,0 +1,60 @@
+{"created_at": "2026-01-09", "job_id": "JOB-001", "preferred_skills": ["CSS", "scikit-learn"], "required_skills": ["communication", "Excel", "SQL"], "title": "Business Intelligence Analyst"}
+{"created_at": "2026-05-12", "job_id": "JOB-002", "preferred_skills": ["Communication", "python"], "required_skills": ["JS", "HTML", "CSS", "React"], "title": "Junior Software Engineer"}
+{"created_at": "2026-04-04", "job_id": "JOB-003", "preferred_skills": ["Linux", "Apache Spark", "Excel"], "required_skills": ["statistics", "Python", "Pandas", "Machine Learning"], "title": "Data Science Intern"}
+{"created_at": "2026-02-19", "job_id": "JOB-004", "preferred_skills": ["Pandas"], "required_skills": ["FastAPI", "REST API", "SQL", "Git"], "title": "Python Developer"}
+{"created_at": "2026-05-14", "job_id": "JOB-005", "preferred_skills": ["PostgreSQL", "NodeJS"], "required_skills": ["Statistics", "Pandas", "SQL"], "title": "Junior Data Analyst"}
+{"created_at": "2026-01-13", "job_id": "JOB-006", "preferred_skills": ["Scikit-Learn"], "required_skills": ["Tableau", "Communication", "Excel", "Power BI", "sql"], "title": "Business Intelligence Analyst"}
+{"created_at": "2026-03-24", "job_id": "JOB-007", "preferred_skills": ["PostgreSQL", "MongoDB"], "required_skills": ["Python", " Scikit-Learn ", "numpy"], "title": "Junior ML Engineer"}
+{"created_at": "2026-06-06", "job_id": "JOB-008", "preferred_skills": ["FastAPI"], "required_skills": ["machine learning", "Python", "numpy"], "title": "Data Science Intern"}
+{"created_at": "2026-03-11", "job_id": "JOB-009", "preferred_skills": ["Excel", "Statistics", "apache spark"], "required_skills": ["JS", "HTML", "React", "TypeScript", "CSS"], "title": "Frontend Developer"}
+{"created_at": "2026-01-14", "job_id": "JOB-010", "preferred_skills": ["Node.js", "data warehousing"], "required_skills": ["pandas", "Python", "Statistics"], "title": "Data Science Intern"}
+{"created_at": "2026-04-27", "job_id": "JOB-011", "preferred_skills": ["django", "Java", "Tableau"], "required_skills": ["python", "SQL", " REST API ", "Git"], "title": "Python Developer"}
+{"created_at": "2026-03-02", "job_id": "JOB-012", "preferred_skills": [" NumPy "], "required_skills": ["CSS", "HTML", "JavaScript", "react", "typescript"], "title": "Frontend Developer"}
+{"created_at": "2026-02-02", "job_id": "JOB-013", "preferred_skills": ["Javascript", " Apache Spark "], "required_skills": ["Python", "REST API", "SQL"], "title": "Python Developer"}
+{"created_at": "2026-05-14", "job_id": "JOB-014", "preferred_skills": ["CSS"], "required_skills": ["Git", "Python", "Pandas", "Statistics", " Machine Learning "], "title": "AI Intern"}
+{"created_at": "2026-05-10", "job_id": "JOB-015", "preferred_skills": ["c++"], "required_skills": ["Python", "Data Warehousing", "ETL"], "title": "ETL Developer"}
+{"created_at": "2026-01-24", "job_id": "JOB-016", "preferred_skills": [" Git ", "Databricks"], "required_skills": ["Excel", " Statistics ", "Python", "SQL", "Pandas"], "title": "Junior Data Analyst"}
+{"created_at": "2026-03-11", "job_id": "JOB-017", "preferred_skills": ["sql", "FastAPI", "Docker"], "required_skills": ["HTML", "TypeScript", "React", "CSS", "JS"], "title": "Frontend Developer"}
+{"created_at": "2026-03-03", "job_id": "JOB-018", "preferred_skills": ["JavaScript"], "required_skills": ["SQL", "Git", "ETL", "Python", "Postgres"], "title": "Associate Data Engineer"}
+{"created_at": "2026-01-17", "job_id": "JOB-019", "preferred_skills": ["communication", "javascript"], "required_skills": ["Tableau", "excel", "PowerBI", "SQL"], "title": "Business Intelligence Analyst"}
+{"created_at": "2026-05-19", "job_id": "JOB-020", "preferred_skills": ["Node.js", "Databricks"], "required_skills": ["Git", "Python", "ETL", "postgresql"], "title": "Associate Data Engineer"}
+{"created_at": "2026-02-03", "job_id": "JOB-021", "preferred_skills": ["Docker", "Problem Solving"], "required_skills": [" Python ", " FastAPI ", "REST API", "git", "SQL"], "title": "Python Developer"}
+{"created_at": "2026-03-23", "job_id": "JOB-022", "preferred_skills": ["excel"], "required_skills": ["Git", " Pandas ", "Python"], "title": "AI Intern"}
+{"created_at": "2026-02-07", "job_id": "JOB-023", "preferred_skills": ["Linux", "CSS"], "required_skills": ["Communication", "tableau", "SQL", "Excel", "PowerBI"], "title": "Business Intelligence Analyst"}
+{"created_at": "2026-06-08", "job_id": "JOB-024", "preferred_skills": ["Pandas", "HTML"], "required_skills": ["Python", "Power BI", "Excel", "SQL", " Statistics "], "title": "Data Analyst"}
+{"created_at": "2026-04-03", "job_id": "JOB-025", "preferred_skills": [" Apache Spark ", "REST API", "NumPy"], "required_skills": ["sql", "PowerBI", "excel", "Python", "Statistics"], "title": "Data Analyst"}
+{"created_at": "2026-03-19", "job_id": "JOB-026", "preferred_skills": ["NodeJS"], "required_skills": ["machine learning", "pandas", "python"], "title": "AI Intern"}
+{"created_at": "2026-04-08", "job_id": "JOB-027", "preferred_skills": ["Scikit-Learn"], "required_skills": ["Statistics", "Python", "Pandas", "Git"], "title": "AI Intern"}
+{"created_at": "2026-04-17", "job_id": "JOB-028", "preferred_skills": ["REST API"], "required_skills": ["Python", "pandas", "Statistics"], "title": "Junior Data Analyst"}
+{"created_at": "2026-05-12", "job_id": "JOB-029", "preferred_skills": ["TypeScript", "powerbi", "React"], "required_skills": ["Python", "SQL", "FastAPI", "REST API", "Git"], "title": "Python Developer"}
+{"created_at": "2026-03-19", "job_id": "JOB-030", "preferred_skills": ["React", "java", "TypeScript"], "required_skills": ["Statistics", "power bi", "SQL", "excel", "Python"], "title": "Data Analyst"}
+{"created_at": "2026-02-03", "job_id": "JOB-031", "preferred_skills": [" Statistics "], "required_skills": ["SQL", "sklearn", "Machine Learning", " Python ", "numpy"], "title": "Junior ML Engineer"}
+{"created_at": "2026-04-19", "job_id": "JOB-032", "preferred_skills": ["Power BI"], "required_skills": ["css", "HTML", " JavaScript "], "title": "Frontend Developer"}
+{"created_at": "2026-03-19", "job_id": "JOB-033", "preferred_skills": ["Power BI"], "required_skills": ["NumPy", "Pandas", "Machine Learning", " Statistics ", "python"], "title": "Data Science Intern"}
+{"created_at": "2026-05-29", "job_id": "JOB-034", "preferred_skills": ["Problem Solving", "Excel", " Power BI "], "required_skills": ["Machine Learning", "Git", "Python", "Statistics", "Pandas"], "title": "AI Intern"}
+{"created_at": "2026-03-22", "job_id": "JOB-035", "preferred_skills": ["powerbi", "Tableau"], "required_skills": ["REST API", "Python", "SQL", "fastapi"], "title": "Python Developer"}
+{"created_at": "2026-02-18", "job_id": "JOB-036", "preferred_skills": ["Flask", "docker"], "required_skills": ["JavaScript", "CSS", " TypeScript ", "React"], "title": "Frontend Developer"}
+{"created_at": "2026-02-20", "job_id": "JOB-037", "preferred_skills": ["JS"], "required_skills": [" Postgres ", "docker", "REST API", "Python"], "title": "Backend Developer"}
+{"created_at": "2026-02-07", "job_id": "JOB-038", "preferred_skills": ["Data Warehousing", "sklearn"], "required_skills": ["javascript", "React", "CSS", "html"], "title": "Junior Software Engineer"}
+{"created_at": "2026-01-20", "job_id": "JOB-039", "preferred_skills": ["Problem Solving", "Power BI", "Tableau"], "required_skills": ["Git", "SQL", "Python", "ETL"], "title": "Associate Data Engineer"}
+{"created_at": "2026-03-19", "job_id": "JOB-040", "preferred_skills": ["Data Warehousing"], "required_skills": ["FastAPI", "SQL", "Python", "REST API"], "title": "Python Developer"}
+{"created_at": "2026-05-07", "job_id": "JOB-041", "preferred_skills": ["SQL", "Docker", "Scikit-Learn"], "required_skills": ["Git", "Javascript", "React", "HTML", "CSS"], "title": "Junior Software Engineer"}
+{"created_at": "2026-03-04", "job_id": "JOB-042", "preferred_skills": ["Databricks"], "required_skills": [" SQL ", "Statistics", "Python", "Excel"], "title": "Data Analyst"}
+{"created_at": "2026-03-23", "job_id": "JOB-043", "preferred_skills": [" ETL ", "Communication", " Pandas "], "required_skills": ["Excel", "Python", "sql", "Statistics"], "title": "Junior Data Analyst"}
+{"created_at": "2026-05-27", "job_id": "JOB-044", "preferred_skills": ["communication"], "required_skills": ["Javascript", "Git", "HTML"], "title": "Junior Software Engineer"}
+{"created_at": "2026-03-18", "job_id": "JOB-045", "preferred_skills": ["Flask", "Docker", "Data Warehousing"], "required_skills": ["NumPy", " Python ", "machine learning", "Pandas"], "title": "Data Science Intern"}
+{"created_at": "2026-02-07", "job_id": "JOB-046", "preferred_skills": ["Statistics", "MongoDB", "NodeJS"], "required_skills": [" React ", "JS", "CSS", "HTML"], "title": "Frontend Developer"}
+{"created_at": "2026-03-21", "job_id": "JOB-047", "preferred_skills": ["MongoDB"], "required_skills": ["NumPy", "sklearn", " SQL ", "python"], "title": "Junior ML Engineer"}
+{"created_at": "2026-01-15", "job_id": "JOB-048", "preferred_skills": [" Data Warehousing ", "Flask", "SQL"], "required_skills": ["Git", "Python", "Pandas", "ML", "Statistics"], "title": "AI Intern"}
+{"created_at": "2026-02-25", "job_id": "JOB-049", "preferred_skills": ["Azure", "CSS", "Flask"], "required_skills": ["statistics", "Power BI", "Python"], "title": "Data Analyst"}
+{"created_at": "2026-03-20", "job_id": "JOB-050", "preferred_skills": ["Databricks", "Git"], "required_skills": ["Docker", "Linux", "Python", "REST API"], "title": "Backend Developer"}
+{"created_at": "2026-03-07", "job_id": "JOB-051", "preferred_skills": ["Tableau"], "required_skills": ["javascript", "Git", "HTML"], "title": "Junior Software Engineer"}
+{"created_at": "2026-03-27", "job_id": "JOB-052", "preferred_skills": ["Azure", "JavaScript"], "required_skills": ["HTML", "React", "CSS", "Git"], "title": "Junior Software Engineer"}
+{"created_at": "2026-02-21", "job_id": "JOB-053", "preferred_skills": ["Docker"], "required_skills": ["CSS", "javascript", "Git", "HTML", "React"], "title": "Junior Software Engineer"}
+{"created_at": "2026-04-17", "job_id": "JOB-054", "preferred_skills": ["Git", "power bi"], "required_skills": [" Javascript ", "HTML", "css"], "title": "Frontend Developer"}
+{"created_at": "2026-06-08", "job_id": "JOB-055", "preferred_skills": ["tableau"], "required_skills": ["sklearn", "python", " NumPy "], "title": "Junior ML Engineer"}
+{"created_at": "2026-03-10", "job_id": "JOB-056", "preferred_skills": ["PostgreSQL", "Linux", "TypeScript"], "required_skills": ["Pandas", "numpy", "Python", "machine learning"], "title": "Data Science Intern"}
+{"created_at": "2026-05-01", "job_id": "JOB-057", "preferred_skills": ["Java", "sklearn", "sql"], "required_skills": ["Pandas", "ML", "Python"], "title": "AI Intern"}
+{"created_at": "2026-04-12", "job_id": "JOB-058", "preferred_skills": ["problem solving", "NodeJS", "docker"], "required_skills": ["numpy", "ml", "SQL", "Python"], "title": "Junior ML Engineer"}
+{"created_at": "2026-03-14", "job_id": "JOB-059", "preferred_skills": ["React", "C++", "html"], "required_skills": ["Excel", "PowerBI", "Statistics", "Python"], "title": "Data Analyst"}
+{"created_at": "2026-04-22", "job_id": "JOB-060", "preferred_skills": ["MongoDB", "Java"], "required_skills": ["ETL", "git", "Python"], "title": "Associate Data Engineer"}

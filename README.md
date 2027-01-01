@@ -7,9 +7,11 @@ postings, shows the closest matches, and points out which skills are
 missing.
 
 Week 1 is the foundation: a clean repository, a reproducible synthetic
-dataset, and tests that prove the data generation is deterministic. The
-skill normaliser, ranking model, safety checks, and FastAPI service are
-added in the following weeks.
+dataset, and tests that prove the data generation is deterministic.
+Week 2 adds the skill normaliser and a frozen evaluation-set design.
+Week 3 adds the hybrid keyword and TF-IDF ranker in
+`src/matching/hybrid_ranker.py`, with an offline comparison against
+keyword-only matching in `reports/hybrid_vs_keyword.md`.
 
 ## Setup
 
@@ -68,13 +70,16 @@ real candidates, companies, or resumes are used anywhere in this project.
 ```text
 smart-job-matcher/
 |-- data/synthetic/          generated JSONL dataset
+|-- data/evaluation/         frozen golden evaluation pairs
+|-- reports/                 offline evaluation reports
+|-- src/matching/            Week 3 hybrid ranker and evaluation
 |-- src/matcher/
 |   |-- data_gen.py          seeded synthetic data generator
 |   |-- taxonomy/            Week 2: skill normaliser
-|   |-- ranking/             Week 3: hybrid matcher
+|   |-- ranking/             reserved for later ranking work
 |   |-- safety/              Week 4: fairness and prompt guardrails
 |   `-- api/                 Week 3: FastAPI routes
-|-- tests/test_data_gen.py   reproducibility and schema tests
+|-- tests/                   reproducibility, parser and ranker tests
 |-- .env.example             placeholder config only
 |-- .gitignore
 |-- LICENSE
@@ -83,6 +88,34 @@ smart-job-matcher/
 |-- constraints.txt          pinned transitive dependencies
 `-- README.md
 ```
+
+## Hybrid ranker
+
+```python
+from matching.hybrid_ranker import HybridRanker, rank_jobs
+
+ranked = rank_jobs(
+    {"skills": ["Python", "SQL"], "resume_text": "Built payment APIs"},
+    [{
+        "job_id": "JOB-1",
+        "title": "Python API Developer",
+        "required_skills": ["Python", "FastAPI", "SQL"],
+        "preferred_skills": ["Docker"],
+        "description": "Build payment APIs and billing workflows",
+    }],
+    top_k=10,
+)
+print(ranked[0]["final_score"], ranked[0]["match_reasons"])
+
+# For many candidates against the same jobs, fit TF-IDF once and reuse:
+# ranker = HybridRanker(jobs)
+# ranked = ranker.rank(candidate, top_k=10)
+```
+
+Reproduce the keyword-only versus hybrid evaluation with
+`PYTHONPATH=src python -m matching.evaluation`. The frozen golden
+set is `data/evaluation/golden_v1.jsonl`, SHA-256
+`e699d79a2e817fadea693a75d7322286dbd5c7c0cbf01748252d244366f5bb07`.
 
 ## Plan
 
